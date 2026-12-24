@@ -4,20 +4,15 @@
   "slippage_rate": 0.001,
   "max_position_fraction": 0.1,
   "risk_fraction_per_trade": 0.005,
-  "lookback_days": 365,
+  "lookback_days": 730,
   "interval": "1d",
+  "min_train_rows": 100,
+  "refit_every": 5,
+  "buy_probability": 0.58,
+  "sell_probability": 0.42,
   "database": "data/paper_trader.db",
   "watchlist": {
-    "stocks": [
-      "RELIANCE.NS",
-      "TCS.NS",
-      "NIFTYBEES.NS",
-      "SPY",
-      "QQQ"
-    ],
-    "crypto": [
-      "BTC/USDT",
-      "ETH/USDT"
-    ]
+    "stocks": ["RELIANCE.NS", "TCS.NS", "NIFTYBEES.NS", "SPY", "QQQ"],
+    "crypto": ["BTC/USDT", "ETH/USDT"]
   }
 }
