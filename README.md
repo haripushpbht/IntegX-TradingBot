@@ -6,13 +6,14 @@ A research-first, PAPER-TRADING-ONLY quantitative trading prototype. It download
 - No broker or exchange credentials are requested or used.
 - No live orders can be placed by this project.
 - Signals are experimental, not financial advice or profit guarantees.
-- Historical backtests can mislead; account for fees, slippage, data quality and out-of-sample performance.
+- Historical backtests can mislead; account for fees, slippage, data quality and out-of-sample performance. The virtual ledger is a simplified simulation, not a broker account.
 
 ## First prototype
 - Indian/US-listed shares and ETFs via Yahoo Finance (unofficial convenience feed).
 - Crypto spot candles via public Binance market data through CCXT.
 - Baseline strategy: SMA 20/50 trend filter plus RSI confirmation.
 - Backtesting with configurable fee and slippage assumptions.
+- Virtual portfolio with simulated BUY/SELL fills, fees, slippage, cash, positions and trade ledger.
 - Streamlit dashboard and scheduled GitHub Actions research scan.
 
 ## Windows setup
