@@ -11,7 +11,10 @@ def add_indicators(frame: pd.DataFrame) -> pd.DataFrame:
     gain = delta.clip(lower=0).rolling(14).mean()
     loss = (-delta.clip(upper=0)).rolling(14).mean()
     rs = gain / loss.replace(0, np.nan)
-    data["rsi14"] = 100 - (100 / (1 + rs))
+    rsi = 100 - (100 / (1 + rs))
+    rsi = rsi.mask((loss == 0) & (gain > 0), 100.0)
+    rsi = rsi.mask((loss == 0) & (gain == 0), 50.0)
+    data["rsi14"] = rsi
     data["returns"] = close.pct_change()
     data["volatility20"] = data["returns"].rolling(20).std() * np.sqrt(252)
     return data
