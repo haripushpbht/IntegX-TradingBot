@@ -1,0 +1,23 @@
+{
+  "starting_cash": 100000,
+  "fee_rate": 0.001,
+  "slippage_rate": 0.001,
+  "max_position_fraction": 0.1,
+  "risk_fraction_per_trade": 0.005,
+  "lookback_days": 365,
+  "interval": "1d",
+  "database": "data/paper_trader.db",
+  "watchlist": {
+    "stocks": [
+      "RELIANCE.NS",
+      "TCS.NS",
+      "NIFTYBEES.NS",
+      "SPY",
+      "QQQ"
+    ],
+    "crypto": [
+      "BTC/USDT",
+      "ETH/USDT"
+    ]
+  }
+}
